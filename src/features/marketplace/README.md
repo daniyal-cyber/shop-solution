@@ -7,6 +7,7 @@ Owned by the Marketplace team: seller onboarding, seller listings with moderatio
 Implemented on the [canonical shop schema](../../../prisma/schema.prisma). There is no Marketplace-specific table or migration. This feature reads and writes the shared `Seller`, `Product`, `Offer`, `OfferItem` and `InventoryBalance` models described in the [shared shop data model](../../../docs/commerce/README.md).
 
 - **API:** `/api/v1/marketplace/*`, contract 3.0.0 ([OpenAPI](api/openapi.yaml)).
+- **Developer docs:** `/docs/marketplace` (code in [`docs/navigation.ts`](docs/navigation.ts) and `components/docs/`).
 - **UI:** seller dashboard at `/seller`. It covers sign-in (interim), shop setup, listing products with variations and images, sales, and shop details.
 - **Moderation:** API only. Admin & Identity builds the moderation pages (agreed in session 6).
 
