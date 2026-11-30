@@ -87,7 +87,16 @@ const teams: {
       { label: "Marketing workspace", href: "/marketing/promotions" },
     ],
   },
-  { slug: "marketplace", name: "Marketplace" },
+  {
+    slug: "marketplace",
+    name: "Marketplace",
+    description: "Live docs",
+    links: [
+      { label: "API docs", href: "/docs/marketplace" },
+      { label: "OpenAPI contract", href: "/docs/marketplace/openapi.yaml" },
+      { label: "Seller dashboard", href: "/seller" },
+    ],
+  },
   { slug: "reviews-ratings", name: "Reviews & Ratings" },
   { slug: "storefront", name: "Storefront" },
 ];
